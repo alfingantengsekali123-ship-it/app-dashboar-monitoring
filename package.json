@@ -1,0 +1,9 @@
+{
+  "name": "dlhk-geojson-score-app",
+  "version": "1.0.0",
+  "description": "Native Android App built with Kotlin and Jetpack Compose. Please use Android Studio or Gradle.",
+  "scripts": {
+    "install": "node -e \"console.log('\\n========================================================================\\n[INFO] Ini adalah Aplikasi Native Android (Kotlin + Jetpack Compose + Gradle).\\n       Project ini tidak menggunakan Node.js/NPM untuk dependensi.\\n\\n[INFO] This is a Native Android Application (Kotlin + Jetpack Compose + Gradle).\\n       This project does not use Node.js/NPM for dependencies.\\n========================================================================\\n\\nCara Menjalankan / How to Run:\\n1. Buka folder ini menggunakan Android Studio (Rekomendasi).\\n2. Android Studio akan otomatis mengunduh Gradle dan melakukan sinkronisasi dependensi.\\n3. Tekan tombol \"Run\" (Segitiga Hijau) untuk menjalankan di Emulator atau HP.\\n\\nAtau lewat CMD (Windows):\\n- Jalankan perintah: gradlew.bat assembleDebug\\n\\nOr via Terminal (macOS/Linux):\\n- Run command: ./gradlew assembleDebug\\n========================================================================\\n')\"",
+    "start": "node -e \"console.log('\\nAplikasi ini berjalan di Android Studio / Gradle. Silakan buka folder ini di Android Studio.\\nThis app runs in Android Studio / Gradle. Please open this folder in Android Studio.\\n')\""
+  }
+}
